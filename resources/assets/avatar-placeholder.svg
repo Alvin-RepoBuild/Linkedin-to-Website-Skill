@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="Profile monogram">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#38bdf8" stroke-opacity="0.12" stroke-width="0.75"/>
+    </pattern>
+  </defs>
+  <rect width="240" height="240" fill="url(#bg)"/>
+  <rect width="240" height="240" fill="url(#grid)"/>
+  <rect x="20" y="20" width="200" height="200" rx="18" fill="none" stroke="url(#accent)" stroke-opacity="0.45" stroke-width="1.5"/>
+  <path d="M20 44 L44 20 M196 20 L220 44 M20 196 L44 220 M196 220 L220 196" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1"/>
+  <text x="120" y="140" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, sans-serif" font-size="84" font-weight="700" letter-spacing="-3" fill="#f8fafc">{{INITIALS}}</text>
+  <text x="120" y="176" text-anchor="middle" font-family="'JetBrains Mono', Consolas, monospace" font-size="11" letter-spacing="3" fill="#38bdf8">PORTFOLIO</text>
+</svg>

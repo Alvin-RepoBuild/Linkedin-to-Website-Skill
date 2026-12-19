@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="{{DEFAULT_MODE}}" data-palette="{{PALETTE}}">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{FULL_NAME}} — Interactive Portfolio &amp; Digital CV</title>
+  <meta name="description" content="Interactive personal portfolio, skill explorer, career timeline, and print-ready CV for {{FULL_NAME}}.">
+
+  <!-- Open Graph / LinkedIn Share Preview Meta Tags -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="{{FULL_NAME}} — Interactive Portfolio">
+  <meta property="og:description" content="Explore career timeline, interactive skills, selected projects, and verified credentials for {{FULL_NAME}}.">
+  <meta property="og:image" content="assets/headshot.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Inline Monogram Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1220'/%3E%3Crect x='4' y='4' width='56' height='56' rx='11' fill='none' stroke='%2338bdf8' stroke-width='2'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='system-ui,sans-serif' font-size='26' font-weight='700' fill='%23f8fafc'%3E{{INITIALS}}%3C/text%3E%3C/svg%3E">
+
+  <!-- Clean Typography with Graceful Offline Fallbacks -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- Subtle Grid Backdrop -->
+  <div class="blueprint-bg" aria-hidden="true"></div>
+
+  <!-- Sticky Navigation Bar -->
+  <header class="site-header no-print">
+    <div class="container header-inner">
+      <a href="#overview" class="brand" aria-label="Home">
+        <span class="brand-mark" id="brand-mark">{{INITIALS}}</span>
+        <span class="brand-text">
+          <strong id="brand-name">{{FULL_NAME}}</strong>
+          <small id="brand-sub">Portfolio</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <a href="#overview" class="nav-link active">Overview</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#projects" class="nav-link" id="nav-projects">Projects</a>
+        <a href="#spotlight" class="nav-link" id="nav-spotlight">Spotlight</a>
+        <a href="#credentials" class="nav-link">Credentials</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" id="print-cv-btn" class="btn btn-ghost btn-sm" title="Print or Save Full CV as PDF">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+          <span>Print CV</span>
+        </button>
+        <button type="button" id="theme-toggle" class="icon-btn" aria-label="Switch color theme" title="Toggle Dark / Light Mode">
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <button type="button" id="mobile-menu-btn" class="icon-btn mobile-only" aria-label="Toggle navigation menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile Navigation" hidden>
+      <a href="#overview">Overview</a>
+      <a href="#skills">Skill Explorer</a>
+      <a href="#experience">Career Timeline</a>
+      <a href="#projects" id="mobile-nav-projects">Projects</a>
+      <a href="#spotlight" id="mobile-nav-spotlight">Spotlight</a>
+      <a href="#credentials">Credentials &amp; Education</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Print-Only Comprehensive CV Header -->
+  <section class="print-only print-cv-header" id="print-cv-header"></section>
+
+  <main class="container main-content">
+    <!-- SECTION 1: BENTO OVERVIEW / HERO -->
+    <section id="overview" class="section">
+      <div class="bento-hero" id="bento-hero"></div>
+    </section>
+
+    <!-- SECTION 2: INTERACTIVE SKILL EXPLORER -->
+    <section id="skills" class="section reveal">
+      <div class="section-head">
+        <div>
+          <span class="section-kicker">01 // CAPABILITY MATRIX</span>
+          <h2>Interactive Skill Explorer</h2>
+          <p class="section-subtitle">Click one or more skills to cross-filter matching roles, projects, and verified credentials across the site.</p>
+        </div>
+        <div class="skill-controls no-print">
+          <div class="search-wrap">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            <input type="search" id="skill-search" placeholder="Search skills by keyword..." aria-label="Filter skills by keyword">
+          </div>
+          <button type="button" id="clear-skills-inline" class="btn btn-outline btn-sm" hidden>Clear Active Filter</button>
+        </div>
+      </div>
+
+      <div class="bento-card skill-explorer-card">
+        <div class="tab-row no-print" id="skill-category-tabs" role="tablist" aria-label="Skill categories"></div>
+        <div class="skill-chips-grid" id="skill-chips-grid"></div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: INTERACTIVE CAREER TIMELINE -->
+    <section id="experience" class="section reveal">
+      <div class="section-head">
+        <div>
+          <span class="section-kicker">02 // CAREER PROGRESSION</span>
+          <h2>Experience Timeline</h2>
+          <p class="section-subtitle">Expand any role to explore full responsibilities, linked projects, and skills applied.</p>
+        </div>
+        <div class="section-actions no-print">
+          <button type="button" id="toggle-all-roles" class="btn btn-outline btn-sm">Expand All Roles</button>
+        </div>
+      </div>
+
+      <div class="timeline" id="experience-timeline"></div>
+    </section>
+
+    <!-- SECTION 4: PROJECTS GALLERY -->
+    <section id="projects" class="section reveal">
+      <div class="section-head">
+        <div>
+          <span class="section-kicker" id="projects-kicker">03 // SELECTED PORTFOLIO</span>
+          <h2><span id="projects-heading">Featured Projects</span> <span class="count-pill" id="projects-count-pill">0</span></h2>
+          <p class="section-subtitle" id="projects-subtitle">Filter by category or region, and click any project card to inspect full scope and skills.</p>
+        </div>
+        <div class="filter-pills no-print" id="project-group-filters" role="group" aria-label="Filter projects"></div>
+      </div>
+
+      <div class="projects-grid" id="projects-grid"></div>
+    </section>
+
+    <!-- SECTION 5: OPTIONAL SPOTLIGHT / THOUGHT LEADERSHIP -->
+    <section id="spotlight" class="section reveal">
+      <div class="section-head">
+        <div>
+          <span class="section-kicker" id="spotlight-kicker">04 // SPOTLIGHT</span>
+          <h2 id="spotlight-heading">Thought Leadership &amp; Innovation</h2>
+          <p class="section-subtitle" id="spotlight-subtitle"></p>
+        </div>
+      </div>
+
+      <div class="ai-bento-grid" id="spotlight-grid"></div>
+    </section>
+
+    <!-- SECTION 6: CREDENTIALS, EDUCATION & AWARDS -->
+    <section id="credentials" class="section reveal">
+      <div class="section-head">
+        <div>
+          <span class="section-kicker">05 // CREDENTIALS &amp; EDUCATION</span>
+          <h2>Certifications, Education &amp; Honors</h2>
+          <p class="section-subtitle">Verified credentials, academic foundations, and industry recognition.</p>
+        </div>
+        <div class="filter-pills no-print" id="cert-category-filters" role="group" aria-label="Filter certifications by category"></div>
+      </div>
+
+      <div class="certs-grid" id="certifications-grid"></div>
+
+      <div class="edu-awards-grid">
+        <div class="bento-card" id="education-card">
+          <div class="card-header-line">
+            <span class="mono-tag">EDUCATION</span>
+            <h3>Academic Foundation</h3>
+          </div>
+          <div id="education-list" class="stack-list"></div>
+        </div>
+
+        <div class="bento-card" id="awards-card">
+          <div class="card-header-line">
+            <span class="mono-tag mono-tag--amber">HONORS &amp; AWARDS</span>
+            <h3>Recognition &amp; Languages</h3>
+          </div>
+          <div id="awards-list" class="stack-list"></div>
+          <div class="languages-box" id="languages-box"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 7: INTERACTIVE CONTACT -->
+    <section id="contact" class="section reveal no-print">
+      <div class="section-head">
+        <div>
+          <span class="section-kicker">06 // CONNECT</span>
+          <h2>Start a Conversation</h2>
+          <p class="section-subtitle" id="contact-subtitle">Reach out directly or connect on LinkedIn.</p>
+        </div>
+      </div>
+
+      <div class="contact-bento" id="contact-bento"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer no-print">
+    <div class="container footer-inner">
+      <p>&copy; <span id="footer-year">2026</span> <strong id="footer-name">{{FULL_NAME}}</strong> &middot; Built with zero-dependency HTML, CSS &amp; Vanilla JS.</p>
+      <div class="footer-links">
+        <a href="#overview">Back to top &uarr;</a>
+        <a id="footer-linkedin" href="#" target="_blank" rel="noopener noreferrer">LinkedIn &nearr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Skill Cross-Filter Bar -->
+  <aside id="floating-filter-bar" class="floating-filter-bar no-print" aria-live="polite" hidden>
+    <div class="floating-filter-inner">
+      <div class="floating-filter-summary">
+        <span class="pulse-dot" aria-hidden="true"></span>
+        <div class="floating-filter-text">
+          <strong id="floating-filter-label">Active Filter</strong>
+          <span id="floating-filter-counts">0 roles &middot; 0 projects &middot; 0 credentials</span>
+        </div>
+      </div>
+      <div class="floating-filter-actions">
+        <a href="#experience" class="chip-link">Roles</a>
+        <a href="#projects" class="chip-link">Projects</a>
+        <a href="#credentials" class="chip-link">Certs</a>
+        <button type="button" id="floating-clear-btn" class="btn btn-primary btn-xs">Clear Filter</button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Project Detail Modal -->
+  <div id="project-modal" class="modal-backdrop no-print" role="dialog" aria-modal="true" aria-labelledby="modal-project-title" hidden>
+    <div class="modal-dialog">
+      <button type="button" id="modal-close-btn" class="modal-close" aria-label="Close project details">&times;</button>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast no-print" role="status" aria-live="polite" hidden></div>
+
+  <!-- Scripts (No build step, works directly via file://) -->
+  <script src="js/profile-data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
