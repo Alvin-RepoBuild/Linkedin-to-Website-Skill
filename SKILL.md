@@ -1,15 +1,15 @@
 ---
-name: linkedin-bento-portfolio
+name: linkedin-to-website
 description: >-
-  Builds a personalized, zero-dependency interactive Bento portfolio website
+  Builds a personalized, zero-dependency interactive portfolio website
   (HTML5, CSS3, Vanilla JavaScript) from any user's LinkedIn profile URL or
   LinkedIn PDF export. Use when a user asks to turn their LinkedIn profile into
-  an interactive personal website, digital resume, or Bento portfolio with live
+  an interactive personal website, digital resume, or portfolio with live
   skill cross-filtering, expandable career timeline, filterable project gallery,
   light/dark themes, and print-ready PDF CV export.
 ---
 
-# LinkedIn to Interactive Bento Portfolio Skill
+# LinkedIn to Website Skill
 
 Turn any user's LinkedIn profile into a polished, beginner-friendly, zero-dependency personal portfolio website (**HTML5 + CSS3 + Vanilla JS** — works immediately by double-clicking `index.html`, with zero `npm` packages or build tools, and deploys free to Netlify Drop or GitHub Pages).
 

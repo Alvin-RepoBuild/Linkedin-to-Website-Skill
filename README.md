@@ -1,4 +1,4 @@
-# LinkedIn to Interactive Bento Portfolio — Antigravity Skill
+# LinkedIn to Website Skill (`Linkedin-to-Website-Skill`)
 
 An open-source, reusable **Antigravity Agent Skill** that transforms **any user's LinkedIn profile** (via LinkedIn URL or PDF export) into a sleek, zero-dependency, interactive personal portfolio website built with plain **HTML5, CSS3, and Vanilla JavaScript**.
 
@@ -22,14 +22,14 @@ An open-source, reusable **Antigravity Agent Skill** that transforms **any user'
 
 ### Global Install (Available in All Workspaces)
 
-Copy the `linkedin-bento-portfolio` folder into your global Antigravity skills directory:
+Copy this repository folder into your global Antigravity skills directory as `linkedin-to-website`:
 
-- **Windows**: `C:\Users\<YourUsername>\.gemini\config\skills\linkedin-bento-portfolio\`
-- **macOS / Linux**: `~/.gemini/config/skills/linkedin-bento-portfolio/`
+- **Windows**: `C:\Users\<YourUsername>\.gemini\config\skills\linkedin-to-website\`
+- **macOS / Linux**: `~/.gemini/config/skills/linkedin-to-website/`
 
 ### Workspace-Only Install (Per Project)
 
-Copy `linkedin-bento-portfolio/` into `.agents/skills/linkedin-bento-portfolio/` inside your project repository.
+Copy this folder into `.agents/skills/linkedin-to-website/` inside your project repository.
 
 ---
 
@@ -37,7 +37,7 @@ Copy `linkedin-bento-portfolio/` into `.agents/skills/linkedin-bento-portfolio/`
 
 Simply prompt your Antigravity agent with your LinkedIn URL (or PDF export), for example:
 
-> "Use the `linkedin-bento-portfolio` skill to build my interactive portfolio website from my LinkedIn profile: `https://www.linkedin.com/in/your-handle/`"
+> "Use the `linkedin-to-website` skill to build my interactive portfolio website from my LinkedIn profile: `https://www.linkedin.com/in/your-handle/`"
 
 The agent will:
 1. Interview you briefly to align on design mood, theme, contact privacy, and section order.

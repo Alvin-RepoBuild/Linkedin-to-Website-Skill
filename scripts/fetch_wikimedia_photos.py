@@ -22,7 +22,7 @@ import urllib.request
 from pathlib import Path
 
 DEFAULT_EXCLUDE = r"logo|icon|map|flag|seal|coat|diagram|plan|sign|portrait|person|people|mrt|station|bus"
-USER_AGENT = "LinkedInBentoPortfolioSkill/1.0 (https://commons.wikimedia.org)"
+USER_AGENT = "LinkedInToWebsiteSkill/1.0 (https://commons.wikimedia.org)"
 
 
 def strip_html(raw: str) -> str:
